@@ -1,11 +1,10 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import App from './App.jsx'
-import Login from './modules/login/login.jsx'
+import { ContratosSeginfor } from './modules/ContratosSegInfo.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Login />
+    <ContratosSeginfor/>
   </StrictMode>,
 )
